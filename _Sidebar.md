@@ -1,16 +1,12 @@
 # `Python OOP Projects`
 
-### `Projects`
+### `Dev Logs`
 
 * [[Pet Simulator]]
 * [[Employee Payroll System]]
 * [[Student Grade System]]
 * [[Recipe Book]]
 * [[Library System]]
-
-### `Development Logs`
-
-* [[Pet Simulator Dev Log]]
 
 ### `Learning`
 
