@@ -11,8 +11,7 @@
 ### `Learning`
 
 * [[OOP Concepts]]
-* [[Python Concepts]]
-* [[What I Learned]]
+* [[Pygame]]
 
 ### `Other`
 
