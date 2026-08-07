@@ -2,9 +2,6 @@ Welcome to the Python-OOP-Projects- wiki!
 
 
 Dev Log - Pet Simulator 
-Yep — I'd make it sound more like **your actual development notes**, less polished/AI-ish, and use Markdown code formatting for things like function names, variables, and Python concepts.
-
-# 🐾 Dev Log — Pet Simulator
 
 This is my dev log for the Pet Simulator I'm building in Python. I'm using it to practice OOP and add more features as I learn new concepts.
 
