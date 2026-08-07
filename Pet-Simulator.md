@@ -1,6 +1,3 @@
-Welcome to the Python-OOP-Projects- wiki!
-
-
 # `Dev Log — Pet Simulator`
 
 This is my dev log for the Pet Simulator I'm building in Python. I'm using it to practice OOP and add more features as I learn new concepts.
