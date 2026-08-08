@@ -7,6 +7,7 @@
 * [[Student Grade System]]
 * [[Recipe Book]]
 * [[Library System]]
+* [[Inventory System]]
 
 ### `Learning`
 
