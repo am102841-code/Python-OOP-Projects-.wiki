@@ -5,6 +5,7 @@
 * [[Pet Simulator]]
 * [[Employee Payroll System]]
 * [[Student Grade System]]
+* [[Physics Simulator]]
 * [[Recipe Book]]
 * [[Library System]]
 * [[Inventory System]]
